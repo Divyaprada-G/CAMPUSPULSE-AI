@@ -1,0 +1,6 @@
+{
+  "name": "CampusPulse AI",
+  "description": "Multilingual Student Grievance Intelligence System for local NLP processing of English, Kannada, and mixed Kannada-English student grievances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
